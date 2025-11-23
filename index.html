@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kemi Tech Solutions - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Internal CSS for homepage */
+        .feature-cards {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-top: 50px;
+        }
+        
+        .feature-card {
+            flex: 1;
+            min-width: 250px;
+            margin: 15px;
+            text-align: center;
+            padding: 30px 20px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container clearfix">
+            <div class="logo">Group 17</div>
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li>
+                        <a href="about.html">About Us</a>
+                       
+                    <li>
+                        <a href="services.html">Services</a>
+                        
+                    </li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Welcome to Kemi Tech Solutions</h1>
+            <p>Your trusted technology partner. We provide innovative IT solutions that streamline operations, enhance productivity and drive business growth.
+From custom software development to IT consulting, we transform challenges into opportunities, helping our business stay ahead in a fast-paced digital world.</p>
+            <a href="team.html" class="btn">Meet Our Team</a>
+        </div>
+    </section>
+    
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Login Section -->
+        <div class="section">
+            <h2>Login to Your Account</h2>
+            <div class="login-form">
+                <form>
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Login</button> <!-- Inline styling -->
+                </form>
+            </div>
+        </div>
+        
+        <!-- Features Section -->
+        <div class="section">
+            <h2>Why Choose Us</h2>
+            <div class="feature-cards">
+                <div class="feature-card">
+                    <i class="fas fa-lightbulb" style="font-size: 48px; color: #4CAF50; margin-bottom: 20px;"></i>
+                    <h3>Innovation</h3>
+                    <p>We stay ahead of industry trends to provide cutting-edge solutions.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-users" style="font-size: 48px; color: #4CAF50; margin-bottom: 20px;"></i>
+                    <h3>Expert Team</h3>
+                    <p>Our professionals bring years of experience and expertise.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-handshake" style="font-size: 48px; color: #4CAF50; margin-bottom: 20px;"></i>
+                    <h3>Partnership</h3>
+                    <p>We build long-term relationships based on trust and results.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Kemi Tech Solutions. All rights reserved.</p>
+                <p>Designed by <span class="highlight">Members of Group 17</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for mobile menu toggle
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            document.getElementById('mainNav').classList.toggle('active');
+        });
+        
+        // For nested dropdowns on mobile
+        document.querySelectorAll('#mainNav li').forEach(function(item) {
+            if (item.querySelector('ul')) {
+                item.addEventListener('click', function(e) {
+                    if (window.innerWidth <= 768) {
+                        e.preventDefault();
+                        this.classList.toggle('active');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

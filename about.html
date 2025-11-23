@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Kemi Tech Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Internal CSS for about page */
+        .mission-vision {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-top: 40px;
+        }
+        
+        .mission, .vision {
+            flex: 1;
+            min-width: 300px;
+            margin: 15px;
+            padding: 30px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container clearfix">
+            <div class="logo">Group 17</div>
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li>
+                        <a href="about.html">About Us</a>
+                       
+                    </li>
+                    <li>
+                        <a href="services.html">Services</a>
+                        
+                    </li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="hero">
+            <h1>About Our Company</h1>
+            <p>Learn more about our journey, mission, and values</p>
+        </div>
+        
+        <div class="section">
+            <div class="card" id="story">
+                <h2>Our Story</h2>
+                <p>Founded in <span class="highlight">2025</span>, Kemi Tech Solutions has been at the forefront of helping businesses adapt to the digital age. Our team of experts combines industry knowledge with technical expertise to deliver outstanding results.</p>
+                <p>We started as a small consulting firm with just three employees and have grown into a full-service digital agency with over 50 professionals. Our growth has been driven by our commitment to client success and our ability to deliver measurable results.</p>
+            </div>
+            
+            <div class="mission-vision">
+                <div class="mission" id="mission">
+                    <h3 style="color: #4CAF50;">Our Mission</h3>
+                    <p>We strive to empower businesses with innovative solutions that drive growth, improve efficiency, and create lasting value for our clients and their customers.</p>
+                </div>
+                <div class="vision">
+                    <h3 style="color: #4CAF50;">Our Vision</h3>
+                    <p>To be the leading provider of digital transformation services, recognized for our innovation, integrity, and commitment to client success.</p>
+                </div>
+            </div>
+            
+            <div class="card" id="values">
+                <h2>Our Values</h2>
+                <p>Integrity, innovation, and client success are at the core of everything we do. We believe in building long-term partnerships based on trust and mutual success.</p>
+                
+                <div style="display: flex; flex-wrap: wrap; margin-top: 30px;">
+                    <div style="flex: 1; min-width: 200px; margin: 10px; padding: 20px; background-color: rgba(76, 175, 80, 0.2); border-radius: 8px;">
+                        <h4 style="color: #4CAF50;">Integrity</h4>
+                        <p>We conduct our business with honesty and transparency, building trust with every interaction.</p>
+                    </div>
+                    <div style="flex: 1; min-width: 200px; margin: 10px; padding: 20px; background-color: rgba(76, 175, 80, 0.2); border-radius: 8px;">
+                        <h4 style="color: #4CAF50;">Innovation</h4>
+                        <p>We constantly explore new technologies and approaches to deliver cutting-edge solutions.</p>
+                    </div>
+                    <div style="flex: 1; min-width: 200px; margin: 10px; padding: 20px; background-color: rgba(76, 175, 80, 0.2); border-radius: 8px;">
+                        <h4 style="color: #4CAF50;">Excellence</h4>
+                        <p>We strive for the highest quality in everything we do, from strategy to execution.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Kemi Tech Solutions. All rights reserved.</p>
+                <p>Designed by <span class="highlight">Members of Group 17</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for mobile menu toggle
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            document.getElementById('mainNav').classList.toggle('active');
+        });
+        
+        // For nested dropdowns on mobile
+        document.querySelectorAll('#mainNav li').forEach(function(item) {
+            if (item.querySelector('ul')) {
+                item.addEventListener('click', function(e) {
+                    if (window.innerWidth <= 768) {
+                        e.preventDefault();
+                        this.classList.toggle('active');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
